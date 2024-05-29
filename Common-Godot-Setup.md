@@ -4,12 +4,12 @@ For window settings, set stretch mode to canvas_items, and make the scale mode i
 
 If you want to apply something like a CRT filter, you need to instead make the window size a few times larger than the "true" resolution, and use a viewport at that "true" resolution. Then in the main scene, you apply the filter to the viewport output texture.
 
-## Common pixel resolutions
+## Common pixel resolutions and why 360p is the best
 
 ![Pie chart of most commonly used screen resolutions according to steam. 1080p is the clear majority taking up 2/3 of the chart.](https://github.com/Cubellia/AC-commonplace-book/blob/main/images/gmtk_steam_hardware_survey_pixel_resolutions.png)
 Be wary of resolution on modern PCs. GMTK made his game at 720p (1280 x 720) and had to redesign it because most monitors use 1080p; which can't be scaled up to cleanly from 720 because it's 1.5x.
 Instead, try scaling down:
-* 360p ( **640 x 360** )is an ideal solution because at 2x it's 720 and at 3x it's 1080. It may sound brutal, but Celeste was actually half that at 180p. Iconoclasts is a beautiful game at 360p.
+* 360p ( **640 x 360** ) is an ideal solution because at 2x it's 720 and at 3x it's 1080. It may sound brutal, but Celeste was actually half that at 180p. Iconoclasts is a beautiful game at 360p.
 * Many indie games use 240p (320 x 240). Gungeon, Shovel Knight, Sonic Mania, Undertale. Unsure what the reason is.
 * GBA: 240 x 160
 * GB: 160 x 144 (10:9)
