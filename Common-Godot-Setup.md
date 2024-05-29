@@ -6,7 +6,7 @@ If you want to apply something like a CRT filter, you need to instead make the w
 
 ## Common pixel resolutions
 
-![](https://media.discordapp.net/attachments/698603150365556779/1216806894132527144/image.png?ex=66576c3a&is=66561aba&hm=b3f7a9516e92aeca85297803f4a9ad062e38b4e8a90977ddd171d887fbf5ddae&=&format=webp&quality=lossless&width=1087&height=736)
+![Pie chart of most commonly used screen resolutions according to steam. 1080p is the clear majority taking up 2/3 of the chart.](https://github.com/Cubellia/AC-commonplace-book/blob/main/images/gmtk_steam_hardware_survey_pixel_resolutions.png)
 Be wary of resolution on modern PCs. GMTK made his game at 720p (1280 x 720) and had to redesign it because most monitors use 1080p; which can't be scaled up to cleanly from 720 because it's 1.5x.
 Instead, try scaling down:
 * 360p ( **640 x 360** )is an ideal solution because at 2x it's 720 and at 3x it's 1080. It may sound brutal, but Celeste was actually half that at 180p. Iconoclasts is a beautiful game at 360p.
