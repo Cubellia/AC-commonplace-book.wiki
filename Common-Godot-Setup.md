@@ -50,3 +50,17 @@ func update_size():
 ```
 Note: your UI might look too big or small at certain resolutions. Providing alternate scaling methods might be a good idea.
 Also, there's no limit to the aspect ratio with this type of scaling, so make sure that your players can't see out of bounds by stretching the window.
+
+## Pixel Font Setup
+
+[Taken from NotJamGames' tutorial](https://not-jam.itch.io/not-jam-font-pack/devlog/749049/pixel-fonts-a-godot-tutorial)
+
+1. Make sure your font is rendered at size specified, or at a multiple of. (Usually stated in title, check creator page otherwise)
+2. In Godot, import settings are as follows:
+ * Antialising to "none"
+ * Generate mipmaps off
+ * Hinting to "none"
+ * Subpixel positioning disabled
+3. Reimport.
+
+NotJamGames has provided a strong variety pack of public domain pixel fonts, [found here.](https://not-jam.itch.io/not-jam-font-pack)
