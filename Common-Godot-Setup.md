@@ -69,10 +69,12 @@ NotJamGames has provided a strong variety pack of public domain pixel fonts, [fo
 
 Sometimes it's useful to take screenshots in Godot itself, sometimes for game mechanics, but also for doing pixel art mockups and posting thumbnails.
 
-```func _process(delta: float) -> void:
+```
+func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("snapshot"):
 		var img = get_viewport().get_texture().get_image()
 		img.save_png("user://snapshot.png")
-		print("snapshot taken")```
+		print("snapshot taken")
+```
 
 If using on a specific SubViewport, just remove the "get_viewport()"
